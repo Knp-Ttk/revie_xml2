@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<introduction xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <title>My First Web Page</title>
+    <name>Name: Kanapong Tektrakul</name>
+    <hobby>Hobby: watching Youtube</hobby>
+    
+    <movie>
+        <link>
+            <xhtml:a href="https://www.youtube.com/watch?v=gMC8kkwbIQQ">Movie: Obsession</xhtml:a>
+        </link>
+    </movie>
+    
+    <music>
+        <link>
+            <xhtml:a href="https://www.youtube.com/watch?v=kagoEGKHZvU">Music: Night dancer</xhtml:a>
+        </link>
+    </music>
+    
+    <back>
+        <xhtml:a href="#">Back</xhtml:a>
+    </back>
+</introduction>
